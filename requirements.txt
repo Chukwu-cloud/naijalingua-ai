@@ -1,0 +1,6 @@
+streamlit>=1.41,<2
+deep-translator>=1.11.4
+gTTS>=2.5.4
+openai>=1.60.0
+duckduckgo-search>=7.0.0
+supabase>=2.10.0
